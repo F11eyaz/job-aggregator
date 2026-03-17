@@ -1,0 +1,58 @@
+# environment
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.so
+.installed.cfg
+
+# virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# logs
+*.log
+logs/
+
+# ide
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# docker
+.dockerignore
+
+# task / spec files
+techtask.md
+CLAUDE.md
+.claude/
+
+# misc
+*.tmp
+*.bak
